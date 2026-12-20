@@ -1,0 +1,23 @@
+{
+  "id": "oeis-a400520-positive-square-triangular-multipliers",
+  "revision": 1,
+  "problem_ids": [
+    "oeis-a400520-positive-square-triangular-multipliers"
+  ],
+  "topic": "The positive least-multiplier conjecture in OEIS A400520",
+  "title": "Least square-and-triangular multipliers extending Johnson's proof of Ratushnyak's conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend Johnson's proof (29 November 2026, OEIS A400520, revision #23) of Ratushnyak's conjecture that a(n)>0 (revision #22, COMMENT) by ordering all admissible products in five families along one Pell orbit. For each positive n, the first positive multiple of n in this list, divided by n, gives the least multiplier within at most n steps. We also give the exact minimum when the product itself must be both square and triangular.",
+  "summary": "The pinned Lean declaration result proves positivity and least-witness semantics, including a(0)=a(1)=1. Written proofs classify all admissible products, bound the search, give the exact simultaneous minimum and establish the recurrence range for A182334.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85/D5/S3/Arith/Congruence/SquareTriangularMultipliers.lean#L144"
+}

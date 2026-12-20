@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "oeis-a400520-positive-square-triangular-multipliers"
+}

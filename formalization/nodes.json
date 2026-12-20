@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:oeis-a400520-positive-square-triangular-multipliers:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85/D5/S3/Arith/Congruence/SquareTriangularMultipliers.lean#L144"
+      },
+      "lineage": "collected:oeis-a400520-positive-square-triangular-multipliers:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a400520-positive-square-triangular-multipliers",
+      "scope": "in_scope",
+      "statement": "For $j=1,2,\\ldots$, take $(x,y)=(x_j,y_j)$ and list\n\\begin{equation}\n y^2-1,\\qquad y^2,\\qquad (x-y)^2-1,\\qquad 9y^2,\\qquad (x+y)^2-1.\n\\end{equation}\nThe concatenation lists every admissible nonnegative integer exactly once\nin increasing order. For $n\\ge1$ the first positive entry divisible by $n$\nequals $na(n)$ and occurs by step $r(m(n))\\le m(n)\\le n$.\nThus $a(n)>0$ for every $n\\ge0$, with $a(0)=a(1)=1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Least square-and-triangular multipliers extending Johnson's proof of Ratushnyak's conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a400520-positive-square-triangular-multipliers"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:oeis-a400520-positive-square-triangular-multipliers:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85/D5/S3/Arith/Congruence/SquareTriangularMultipliers.lean#L144"
+      },
+      "lineage": "collected:oeis-a400520-positive-square-triangular-multipliers:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a400520-positive-square-triangular-multipliers",
+      "scope": "in_scope",
+      "statement": "For $d\\ge1$ the rank $r(d)$ exists and $d\\mid y_j$ exactly when\n$r(d)\\mid j$. Moreover $r(d)\\le d$, with equality precisely for\npowers of two, including $1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Least square-and-triangular multipliers extending Johnson's proof of Ratushnyak's conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a400520-positive-square-triangular-multipliers"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:oeis-a400520-positive-square-triangular-multipliers:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85/D5/S3/Arith/Congruence/SquareTriangularMultipliers.lean#L144"
+      },
+      "lineage": "collected:oeis-a400520-positive-square-triangular-multipliers:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a400520-positive-square-triangular-multipliers",
+      "scope": "in_scope",
+      "statement": "For $n\\ge1$, the positive multipliers making $nk$ both square and\ntriangular are exactly\n\\[\n k=\\frac{y_{\\ell r(m(n))}^2}{n},\\qquad \\ell=1,2,\\ldots,\n\\]\nin increasing order.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Least square-and-triangular multipliers extending Johnson's proof of Ratushnyak's conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a400520-positive-square-triangular-multipliers"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:oeis-a400520-positive-square-triangular-multipliers:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6a50b8f5bb4f5bf8b46d270a2bca1ccc4a3e3f85/D5/S3/Arith/Congruence/SquareTriangularMultipliers.lean#L144"
+      },
+      "lineage": "collected:oeis-a400520-positive-square-triangular-multipliers:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a400520-positive-square-triangular-multipliers",
+      "scope": "in_scope",
+      "statement": "After $0,1$, the sequence consists of consecutive triples\n\\[\n (x_j-y_j)^2-1,\\quad 9y_j^2+1,\\quad (x_j+y_j)^2-1\\qquad(j\\ge1).\n\\]\nGreathouse's recurrence $b_i=35b_{i-3}-35b_{i-6}+b_{i-9}$ in\n\\cite{near} holds for $i\\ge12$. At $10,11$ its right side gives\n$11025,17956$ in place of $11026,17955$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Least square-and-triangular multipliers extending Johnson's proof of Ratushnyak's conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a400520-positive-square-triangular-multipliers"
+    }
+  ]
+}
