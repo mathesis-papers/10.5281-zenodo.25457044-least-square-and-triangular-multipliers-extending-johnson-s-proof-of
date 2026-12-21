@@ -5,13 +5,15 @@
 We extend Johnson's proof (29 November 2026, OEIS A400520, revision #23) of Ratushnyak's conjecture that a(n)>0 (revision #22, COMMENT) by ordering all admissible products in five families along one Pell orbit. For each positive n, the first positive multiple of n in this list, divided by n, gives the least multiplier within at most n steps. We also give the exact minimum when the product itself must be both square and triangular.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25457045](https://doi.org/10.5281/zenodo.25457045)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25457044](https://doi.org/10.5281/zenodo.25457044)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [oeis-a400520-positive-square-triangular-multipliers](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a400520-positive-square-triangular-multipliers?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Least square-and-triangular multipliers extending Johnson's proof of Ratushnyak's conjecture. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a400520-positive-square-triangular-multipliers?version=1
+Haobo Ma, Wenlin Zhang (2026). Least square-and-triangular multipliers extending Johnson's proof of Ratushnyak's conjecture. Mathesis, version 1. https://doi.org/10.5281/zenodo.25457045
 
 ## Statement progress
 
